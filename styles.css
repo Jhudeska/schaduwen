@@ -1,0 +1,41 @@
+body {
+    background-color: darkgrey;
+}
+
+.vierkant {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px orange;
+    margin-bottom: 30px;
+
+}
+
+.vierkant1 {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 255, 0.10);
+    margin-bottom: 30px;
+}
+
+.vierkant2 {
+    background-color: white;ååå
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(255, 0, 0, 0.16);
+    margin-bottom: 30px;
+}
+
+.vierkant3 {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px rgba(0, 255, 0, 0.15);
+    margin-bottom: 30px;
+}
+
